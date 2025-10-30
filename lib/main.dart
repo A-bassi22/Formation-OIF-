@@ -150,7 +150,6 @@ class _IconeItem extends StatelessWidget {
   }
 }
 
-// ===== 6. PartieRubrique =====
 class PartieRubrique extends StatelessWidget {
   const PartieRubrique({super.key});
 
